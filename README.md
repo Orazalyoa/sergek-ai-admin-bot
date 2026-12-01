@@ -1,5 +1,6 @@
 # 🤖 Sergek AI — AI-администратор для бизнеса в Telegram
 
+[![CI](https://github.com/Orazalyoa/sergek-ai-admin-bot/actions/workflows/ci.yml/badge.svg)](https://github.com/Orazalyoa/sergek-ai-admin-bot/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.12-blue)
 ![aiogram](https://img.shields.io/badge/aiogram-3.x-2CA5E0)
 ![mypy](https://img.shields.io/badge/mypy-strict-success)
