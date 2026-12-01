@@ -1,0 +1,24 @@
+services:
+  bot:
+    build: .
+    container_name: sergek-ai-admin-bot
+    restart: unless-stopped
+    env_file: .env
+    volumes:
+      - bot-data:/app/data
+      - ./business.yaml:/app/business.yaml:ro  # правка базы знаний без пересборки
+    # Харденинг: файловая система только для чтения, без лишних прав
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop: [ALL]
+    security_opt:
+      - no-new-privileges:true
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+volumes:
+  bot-data:
